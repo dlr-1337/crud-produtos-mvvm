@@ -163,7 +163,7 @@ flowchart LR
     VM --> R
     R --> S
     R <--> P
-    S <-- "HTTPS + JSON" --> API
+    S <-->|"HTTPS + JSON"| API
 ```
 
 | Camada | Classe | Responsabilidade |
